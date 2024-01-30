@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractExtensionPeriod__c</fullName>
+    <label>自動更新時の契約延長期間(月)</label>
+    <type>Number</type>
+    <defaultValue>3</defaultValue>
+    <precision>1</precision>
+    <scale>0</scale>
+    <required>false</required>
+</CustomField>

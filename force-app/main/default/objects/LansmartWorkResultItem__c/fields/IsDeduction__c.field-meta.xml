@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsDeduction__c</fullName>
+    <label>控除かどうか</label>
+    <type>Text</type>
+    <required>false</required>
+    <length>100</length>
+</CustomField>

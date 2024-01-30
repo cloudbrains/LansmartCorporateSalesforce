@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LansmartOrder__c</fullName>
+    <label>Lansmart発注</label>
+    <type>Lookup</type>
+    <referenceTo>LansmartOrder__c</referenceTo>
+    <relationshipName>LansmartPaymentItems</relationshipName>
+    <relationshipLabel>Lansmart稼働条件</relationshipLabel>
+    <required>true</required>
+    <deleteConstraint>Restrict</deleteConstraint>
+</CustomField>

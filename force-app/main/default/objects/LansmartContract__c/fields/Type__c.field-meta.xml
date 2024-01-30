@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <label>契約形態</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>準委任</fullName>
+                <default>true</default>
+                <label>準委任</label>
+            </value>
+            <value>
+                <fullName>請負</fullName>
+                <default>false</default>
+                <label>請負</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
