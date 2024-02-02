@@ -16,6 +16,7 @@ Salesforce
 ```sh
 sfdx auth:web:login -a YourOrganization
 ```
+
 デプロイしたいSalesforceにログインする（Sandboxの場合）
 ```sh
 sfdx auth:web:login -r https://test.salesforce.com -a YourOrganization
