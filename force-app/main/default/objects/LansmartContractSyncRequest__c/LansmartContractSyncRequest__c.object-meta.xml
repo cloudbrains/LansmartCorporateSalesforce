@@ -5,7 +5,7 @@
     <nameField>
         <label>ID</label>
         <type>AutoNumber</type>
-        <displayFormat>Contract-{00000000}</displayFormat>
+        <displayFormat>Request-{00000000}</displayFormat>
         <startingNumber>1</startingNumber>
     </nameField>
     <deploymentStatus>Deployed</deploymentStatus>
