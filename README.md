@@ -14,17 +14,17 @@ Salesforce
 
 デプロイしたいSalesforceにログインする
 ```sh
-sfdx auth:web:login -a YourOrganization
+sfdx auth:web:login -a <YourOrganization>
 ```
 
 デプロイしたいSalesforceにログインする（Sandboxの場合）
 ```sh
-sfdx auth:web:login -r https://test.salesforce.com -a YourOrganization
+sfdx auth:web:login -r https://test.salesforce.com -a <YourOrganization>
 ```
 
 
 CustomObjectをデプロイする
 ```sh
-sfdx force:source:deploy -m "CustomObject" -u YourOrganization 
+sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 ```
 
