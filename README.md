@@ -28,3 +28,4 @@ CustomObjectをデプロイする
 sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 ```
 
+権限セット`Lansmartユーザー`をカスタムオブジェクトへアクセスするユーザーに割り当てる
