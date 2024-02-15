@@ -57,6 +57,21 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>LansmartContract__c.ActualWorkerName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ClientManagerName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ContractorManagerName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>LansmartInvoice__c.AmountDiff__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -108,6 +123,11 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>LansmartOrder__c.Note__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartOrder__c.FinishDate__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
