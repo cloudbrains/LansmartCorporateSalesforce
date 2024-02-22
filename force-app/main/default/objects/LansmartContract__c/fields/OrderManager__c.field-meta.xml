@@ -4,5 +4,4 @@
     <label>発注担当者</label>
     <type>Email</type>
     <required>false</required>
-    <length>100</length>
 </CustomField>
