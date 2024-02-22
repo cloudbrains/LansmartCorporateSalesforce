@@ -3,7 +3,6 @@
     <fullName>ActualWorkerName__c</fullName>
     <label>業務実施者名</label>
     <type>Text</type>
-    <unique>true</unique>
     <required>false</required>
     <length>100</length>
 </CustomField>

@@ -3,7 +3,6 @@
     <fullName>ClientManagerName__c</fullName>
     <label>発注側責任者名</label>
     <type>Text</type>
-    <unique>true</unique>
     <required>false</required>
     <length>100</length>
 </CustomField>
