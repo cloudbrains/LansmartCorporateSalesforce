@@ -3,6 +3,7 @@
     <fullName>LansmartID__c</fullName>
     <label>LansmartID</label>
     <type>Text</type>
+    <unique>true</unique>
     <required>true</required>
     <length>100</length>
 </CustomField>

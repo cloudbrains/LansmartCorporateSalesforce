@@ -17,11 +17,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>LansmartContract__c.DeliveryFormat__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>LansmartContract__c.EarlyCancelDate__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -198,6 +193,11 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>LansmartSyncError__c.Place__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartSyncError__c.LansmartContractSyncRequest__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>

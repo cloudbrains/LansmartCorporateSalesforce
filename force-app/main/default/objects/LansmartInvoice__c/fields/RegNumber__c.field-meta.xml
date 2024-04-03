@@ -3,6 +3,6 @@
     <fullName>RegNumber__c</fullName>
     <label>インボイス登録番号</label>
     <type>Text</type>
-    <required>true</required>
+    <required>false</required>
     <length>100</length>
 </CustomField>

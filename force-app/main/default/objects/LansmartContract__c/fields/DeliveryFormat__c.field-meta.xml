@@ -3,6 +3,6 @@
     <fullName>DeliveryFormat__c</fullName>
     <label>納品形式</label>
     <type>Text</type>
-    <required>false</required>
+    <required>true</required>
     <length>100</length>
 </CustomField>

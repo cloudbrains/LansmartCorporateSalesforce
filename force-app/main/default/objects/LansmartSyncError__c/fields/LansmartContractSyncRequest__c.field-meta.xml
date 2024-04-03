@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LansmartContractSyncRequest__c</fullName>
+    <label>Lansmart契約同期リクエスト</label>
+    <type>Lookup</type>
+    <referenceTo>LansmartContractSyncRequest__c</referenceTo>
+    <relationshipName>LansmartSyncErrorss</relationshipName>
+    <relationshipLabel>Lansmart同期エラー</relationshipLabel>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <required>false</required>
+</CustomField>
