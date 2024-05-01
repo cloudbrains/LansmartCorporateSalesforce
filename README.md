@@ -50,12 +50,18 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 
 2024-04-03
 
- * LansmartSyncErrorにLansmartContractSyncRequestへの参照が追加されました
-  * LansmartInvoiceにIsBankAccountChangedが追加されました
-  * LansmartWorkResultItemにIsAddedが追加されました
-  * LansmartContract/DeliveryFormatがrequiredになりました
-  * LansmartInvoice/RegNumberがoptionalになりました
-  * LansmartInvoice/LansmartIDがuniqueになりました
-  * LansmartInvoiceからLansmartOrderIDが削除されました
-  * LansmartWorkResultItemからLansmartIDが削除されました
+* LansmartSyncErrorにLansmartContractSyncRequestへの参照が追加されました
+* LansmartInvoiceにIsBankAccountChangedが追加されました
+* LansmartWorkResultItemにIsAddedが追加されました
+* LansmartContract/DeliveryFormatがrequiredになりました
+* LansmartInvoice/RegNumberがoptionalになりました
+* LansmartInvoice/LansmartIDがuniqueになりました
+* LansmartInvoiceからLansmartOrderIDが削除されました
+* LansmartWorkResultItemからLansmartIDが削除されました
   
+2024-05-01
+
+* LansmartExpenseItemにSubTotalが追加されました
+* LansmartExpenseItemのDateがrequiredになりました
+* LansmartExpenseItemのSupplierNameがrequiredになりました
+* LansmartTransportationItemのDateがrequiredになりました
