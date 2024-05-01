@@ -3,6 +3,6 @@
     <fullName>SupplierName__c</fullName>
     <label>取引先名</label>
     <type>Text</type>
-    <required>false</required>
+    <required>true</required>
     <length>100</length>
 </CustomField>
