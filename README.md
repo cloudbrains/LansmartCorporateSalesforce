@@ -2,6 +2,11 @@
 
 LansmartとSalesforceを連携するためのSalesforce DX projectです。
 
+## 仕様
+
+Lansmartカスタムオブジェクトのデータ項目（構造）について
+https://www.notion.so/Lansmart-8a1df45569b24247960ec540ea37f5da#5e8805c46af946078b31abd50788a76b
+
 ## 準備
 
 Salesforce clientをインストールしてください。
@@ -29,3 +34,28 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 ```
 
 権限セット`Lansmartユーザー`をカスタムオブジェクトへアクセスするユーザーに割り当てる
+
+# Lansmartとの連携手順
+
+0.	salesforceオプションを有効にします（管理者）		
+1.	LansmartAPIへアクセスするためのユーザーキーとアクセストークンを払い出します（管理者）		
+2.	管理者から1を受け取ります		
+3.	企業オーナーでLansmarへログインします		
+4.	企業設定-外部連携からsalesforce連携モーダルを開きます		
+5.	salesforceとのOAuth連携を行います		
+6.	Lansmartの連携画面でユーザーキーとアクセストークンを設定します		
+7.	契約同期/請求同期それぞれ行います		
+
+# 修正履歴
+
+2024-04-03
+
+ * LansmartSyncErrorにLansmartContractSyncRequestへの参照が追加されました
+  * LansmartInvoiceにIsBankAccountChangedが追加されました
+  * LansmartWorkResultItemにIsAddedが追加されました
+  * LansmartContract/DeliveryFormatがrequiredになりました
+  * LansmartInvoice/RegNumberがoptionalになりました
+  * LansmartInvoice/LansmartIDがuniqueになりました
+  * LansmartInvoiceからLansmartOrderIDが削除されました
+  * LansmartWorkResultItemからLansmartIDが削除されました
+  
