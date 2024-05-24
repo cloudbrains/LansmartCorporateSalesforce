@@ -72,6 +72,26 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationClientCompanyName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationClientEmail__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationClientContractorName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationIsAuto__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>LansmartInvoice__c.AmountDiff__c</field>
         <readable>true</readable>
     </fieldPermissions>

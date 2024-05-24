@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ClientConfirmationClientContractorName__c</fullName>
+    <label>クライアント業務報告書クライアント担当者名</label>
+    <type>Text</type>
+    <required>false</required>
+    <length>100</length>
+</CustomField>

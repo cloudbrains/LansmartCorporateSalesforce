@@ -12,6 +12,11 @@
                 <label>なし</label>
             </value>
             <value>
+                <fullName>15分切り捨て</fullName>
+                <default>false</default>
+                <label>15分切り捨て</label>
+            </value>
+            <value>
                 <fullName>30分切り捨て</fullName>
                 <default>false</default>
                 <label>30分切り捨て</label>
