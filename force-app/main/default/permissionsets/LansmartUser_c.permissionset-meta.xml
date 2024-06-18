@@ -137,6 +137,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>LansmartInvoice__c.ClientConfirmationStatus__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>LansmartOrder__c.ExternalID__c</field>
         <readable>true</readable>
     </fieldPermissions>

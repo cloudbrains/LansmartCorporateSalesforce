@@ -3,6 +3,6 @@
     <fullName>ClientConfirmationStatus__c</fullName>
     <label>業務報告書確認ステータス</label>
     <type>Text</type>
-    <required>true</required>
+    <required>false</required>
     <length>100</length>
 </CustomField>
