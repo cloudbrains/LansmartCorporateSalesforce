@@ -65,3 +65,12 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 * LansmartExpenseItemのDateがrequiredになりました
 * LansmartExpenseItemのSupplierNameがrequiredになりました
 * LansmartTransportationItemのDateがrequiredになりました
+
+2024-05-23
+
+* LansmartContractにClientConfirmationClientEmailが追加されました
+* LansmartContractにClientConfirmationCelientContractorNameが追加されました
+* LansmartContractにClientConfirmationClientCompanyNameが追加されました
+* LansmartContractにClientConfirmationIsAutoSendが追加されました
+* LansmartPaymentItemのTimeRoundingPolicyに15分切り捨てが追加されました
+* LansmartInvoiceにClientConfirmationStatusが追加されました
