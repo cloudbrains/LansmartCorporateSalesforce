@@ -74,3 +74,7 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 * LansmartContractにClientConfirmationIsAutoSendが追加されました
 * LansmartPaymentItemのTimeRoundingPolicyに15分切り捨てが追加されました
 * LansmartInvoiceにClientConfirmationStatusが追加されました
+
+2024-08-22
+
+* LansmartOrderのNoteがLongTextAreaに変更されました
