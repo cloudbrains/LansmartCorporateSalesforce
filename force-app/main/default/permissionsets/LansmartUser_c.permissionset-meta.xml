@@ -272,6 +272,21 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>LansmartOrderConfirmation__c.ToPhoneNumber__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartOrderConfirmation__c.ToZipcode__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartOrderConfirmation__c.ToAddress__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>LansmartOrderConfirmation__c.LastApprovedAt__c</field>
         <readable>true</readable>
     </fieldPermissions>

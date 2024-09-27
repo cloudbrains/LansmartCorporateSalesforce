@@ -3,6 +3,6 @@
     <fullName>ToZipcode__c</fullName>
     <label>発注先郵便番号</label>
     <type>Text</type>
-    <required>true</required>
+    <required>false</required>
     <length>100</length>
 </CustomField>

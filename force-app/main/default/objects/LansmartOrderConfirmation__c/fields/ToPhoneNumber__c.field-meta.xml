@@ -3,6 +3,6 @@
     <fullName>ToPhoneNumber__c</fullName>
     <label>発注先電話番号</label>
     <type>Text</type>
-    <required>true</required>
+    <required>false</required>
     <length>100</length>
 </CustomField>

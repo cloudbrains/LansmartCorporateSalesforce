@@ -3,6 +3,6 @@
     <fullName>ToAddress__c</fullName>
     <label>発注先住所</label>
     <type>Text</type>
-    <required>true</required>
+    <required>false</required>
     <length>100</length>
 </CustomField>

@@ -78,3 +78,8 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 2024-08-22
 
 * LansmartOrderのNoteがLongTextAreaに変更されました
+
+2024-09-18
+
+* LansmartOrdeConfirmationが追加されました
+* LansmartContractのWorkDescriptionがLongTextAreaに変更されました
