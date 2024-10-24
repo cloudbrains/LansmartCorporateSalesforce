@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>MonthCount__c</fullName>
-    <label>締め日</label>
+    <label>発注月数</label>
     <type>Number</type>
     <defaultValue>1</defaultValue>
     <required>true</required>
