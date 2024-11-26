@@ -97,6 +97,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>LansmartContract__c.BasicContractDocumentName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>LansmartInvoice__c.AmountDiff__c</field>
         <readable>true</readable>
     </fieldPermissions>

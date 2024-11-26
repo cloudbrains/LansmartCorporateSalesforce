@@ -85,4 +85,9 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 * LansmartContractのWorkDescriptionがLongTextAreaに変更されました
 
 2024-10-23
- * LansmartOrderにMonthCountが追加されました
+* LansmartOrderにMonthCountが追加されました
+
+2024-11-25
+* LansmartContractにBasicContractDocumentNameが追加されました
+* LansmartOrderにShouldHideOptionDetailNoteが追加されました
+

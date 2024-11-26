@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ShouldHideOptionDetailNote__c</fullName>
+    <label>備考のオプション詳細を非表示するか</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>非表示にする</fullName>
+                <default>false</default>
+                <label>非表示にする</label>
+            </value>
+            <value>
+                <fullName>非表示にしない</fullName>
+                <default>true</default>
+                <label>非表示にしない</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <required>true</required>
+</CustomField>
