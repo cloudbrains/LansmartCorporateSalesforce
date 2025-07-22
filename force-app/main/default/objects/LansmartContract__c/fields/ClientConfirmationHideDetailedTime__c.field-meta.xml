@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ClientConfirmationHideDetailedTime__c</fullName>
+    <label>クライアント業務報告書詳細時間を非表示にするか</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>する</fullName>
+                <default>false</default>
+                <label>する</label>
+            </value>
+            <value>
+                <fullName>しない</fullName>
+                <default>true</default>
+                <label>しない</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <required>false</required>
+</CustomField>

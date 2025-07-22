@@ -102,6 +102,21 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationHideDetailedTime__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationIncludeExpense__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.ClientConfirmationIncludeTransportation__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>LansmartInvoice__c.AmountDiff__c</field>
         <readable>true</readable>
     </fieldPermissions>

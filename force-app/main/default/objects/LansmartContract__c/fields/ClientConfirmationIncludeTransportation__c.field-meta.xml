@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ClientConfirmationIncludeTransportation__c</fullName>
+    <label>クライアント業務報告書に交通費を含めるか</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>含める</fullName>
+                <default>true</default>
+                <label>含める</label>
+            </value>
+            <value>
+                <fullName>含めない</fullName>
+                <default>false</default>
+                <label>含めない</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <required>false</required>
+</CustomField>
