@@ -91,6 +91,10 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
 * LansmartContractにBasicContractDocumentNameが追加されました
 * LansmartOrderにShouldHideOptionDetailNoteが追加されました
 
-2025-01-08
+2025-07-08
 * LansmartContractにClientConfirmationHideDetailedTime/ClientConfirmationIncludeExpense/ClientConfirmationIncludeTransportationが追加されました
-* LansmartMonthlyCondition__cカスタムオブジェクトが追加されました（月次条件管理）
+* LansmartMonthlyCondition__cカスタムオブジェクトが追加されました（時間レンジの月次条件）
+
+2025-07-23
+* LansmartContractにEarlyCancelNoteが追加されました
+* LansmartPaymentItemにBasePrice/BaseThresholdMin/BaseThresholdMaxが追加されました
