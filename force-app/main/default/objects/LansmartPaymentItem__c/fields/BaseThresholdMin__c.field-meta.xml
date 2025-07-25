@@ -3,7 +3,7 @@
     <fullName>BaseThresholdMin__c</fullName>
     <label>基準控除閾値</label>
     <type>Number</type>
-    <required>true</required>
+    <required>false</required>
     <scale>0</scale>
     <precision>18</precision>
 </CustomField>
