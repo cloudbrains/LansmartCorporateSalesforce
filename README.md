@@ -30,7 +30,10 @@ sfdx auth:web:login -r https://test.salesforce.com -a <YourOrganization>
 
 CustomObjectをデプロイする
 ```sh
-sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>
+sf project deploy start \
+  --metadata CustomObject \
+  --metadata PermissionSet \
+  --target-org <YourOrganization>
 ```
 
 権限セット`Lansmartユーザー`をカスタムオブジェクトへアクセスするユーザーに割り当てる
