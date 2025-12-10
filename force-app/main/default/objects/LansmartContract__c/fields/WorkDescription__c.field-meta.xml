@@ -3,6 +3,6 @@
     <fullName>WorkDescription__c</fullName>
     <label>業務内容</label>
     <type>LongTextArea</type>
-    <length>256</length>
+    <length>1000</length>
     <visibleLines>3</visibleLines>
 </CustomField>
