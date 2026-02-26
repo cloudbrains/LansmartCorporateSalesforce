@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsWorkingTimeOnly__c</fullName>
+    <label>業務報告で稼働合計時間のみ入力する</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>する</fullName>
+                <default>false</default>
+                <label>する</label>
+            </value>
+            <value>
+                <fullName>しない</fullName>
+                <default>true</default>
+                <label>しない</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <required>false</required>
+</CustomField>
