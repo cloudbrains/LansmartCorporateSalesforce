@@ -113,3 +113,7 @@ sf project deploy start \
 - LansmartContractにIsWorkingTimeOnlyが追加されました（業務報告で稼働合計時間のみ入力する）
 - LansmartMonthlyConditionにExternalIDが追加されました
 - LansmartWorkResultItemにExternalMonthlyConditionIDが追加されました（月次条件外部ID）
+
+2026-03-26
+
+- LansmartInvoiceのNoteがLongTextAreaに変更されました
