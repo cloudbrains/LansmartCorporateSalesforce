@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WorkTimeInputType__c</fullName>
+    <label>業務報告書の稼働時間の入力形式</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>開始終了休憩</fullName>
+                <default>false</default>
+                <label>開始終了休憩</label>
+            </value>
+            <value>
+                <fullName>1日合計</fullName>
+                <default>false</default>
+                <label>1日合計</label>
+            </value>
+            <value>
+                <fullName>月合計</fullName>
+                <default>false</default>
+                <label>月合計</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <required>false</required>
+</CustomField>

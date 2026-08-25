@@ -373,6 +373,11 @@
         <field>LansmartOrderConfirmation__c.FinishDate__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartContract__c.WorkTimeInputType__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Lansamrtユーザー</label>
 </PermissionSet>

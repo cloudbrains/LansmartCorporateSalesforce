@@ -117,3 +117,17 @@ sf project deploy start \
 2026-03-26
 
 - LansmartInvoiceのNoteがLongTextAreaに変更されました
+
+2026-08-24
+
+- LansmartContractにWorkTimeInputTypeが追加されました（業務報告書の稼働時間の入力形式: `開始終了休憩` / `1日合計` / `月合計`）
+  - `月合計`は準委任契約でのみ設定できます
+  - 未設定の場合は従来どおりIsWorkingTimeOnlyに従います（`する` = `1日合計`、`しない` = `開始終了休憩`）。両方設定されている場合はWorkTimeInputTypeが優先されます
+  - WorkTimeInputTypeが`月合計`の契約では、業務報告に日別の稼働記録が存在しないため、LansmartWorkReportは同期されますがLansmartWorkRecordは作成されません（費目ごとの月合計はLansmartWorkResultItemのAmount/TotalAmountで確認できます）
+- 控除閾値/超過閾値が小数点以下1桁まで入力できるようになりました（Lansmart側のDECIMAL(10,1)化への追従）
+  - LansmartMonthlyConditionのThresholdMin/ThresholdMax
+  - LansmartPaymentItemのFirstMonthThresholdMin/FirstMonthThresholdMax/SecondMonthThresholdMin/SecondMonthThresholdMax/BaseThresholdMin/BaseThresholdMax
+- Lansmart側で支払サイト（MonthAfterSight）/ 支払予定日（PaymentDate）/ 締め日（CutOffDate）が発注書から契約へ移動しました
+  - 後方互換性のため、カスタムオブジェクト上はLansmartOrderの項目のままとし、スキーマ変更は行いません
+  - 同期時は契約に紐づく発注書のうち有効期間開始日が最新のものの値をLansmartの契約に反映します（1契約内で発注書ごとに値を変えることはできなくなります）
+  - Lansmartの契約で新たに必須となった月次処理（monthly_closing_type）は`invoice`（請求書）固定で同期します

@@ -45,7 +45,8 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>  
 - **LansmartInvoice__c**: 請求書データ（支払い詳細、銀行情報、金額）
 - **LansmartOrderConfirmation__c**: 発注確認書の追跡
 - **LansmartPaymentItem__c**: 発注書の支払い明細項目
-- **LansmartWorkRecord__c**: 個別作業記録
+- **LansmartMonthlyCondition__c**: 時間レンジの月次条件（稼働条件にリンク）
+- **LansmartWorkRecord__c**: 個別作業記録（日別。契約のWorkTimeInputTypeが`月合計`の場合は作成されない）
 - **LansmartWorkReport__c**: 作業報告書サマリー
 - **LansmartWorkResultItem__c**: 作業結果計算
 - **LansmartExpenseItem__c**: 経費追跡
@@ -56,6 +57,7 @@ sfdx force:source:deploy -m "CustomObject,PermissionSet" -u <YourOrganization>  
 ### 主要なリレーション
 - OrderはContract経由で`LansmartContract__c`参照でリンク
 - PaymentItemはOrder経由で`LansmartOrder__c`参照でリンク
+- MonthlyConditionはPaymentItem経由で`LansmartPaymentItem__c`参照でリンク
 - WorkRecordはWorkReport経由で`LansmartWorkReport__c`参照でリンク
 - WorkReportはInvoice経由で`LansmartInvoice__c`参照でリンク
 - SyncErrorはSyncRequest経由で`LansmartContractSyncRequest__c`参照でリンク
