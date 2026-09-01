@@ -131,3 +131,7 @@ sf project deploy start \
   - 後方互換性のため、カスタムオブジェクト上はLansmartOrderの項目のままとし、スキーマ変更は行いません
   - 同期時は契約に紐づく発注書のうち有効期間開始日が最新のものの値をLansmartの契約に反映します（1契約内で発注書ごとに値を変えることはできなくなります）
   - Lansmartの契約で新たに必須となった月次処理（monthly_closing_type）は`invoice`（請求書）固定で同期します
+
+2026-09-01
+
+- LansmartInvoiceのPhoneNumberがoptionalになりました（Lansmart側で電話番号が空のまま保存できるため、必須だと請求書が同期できない）
