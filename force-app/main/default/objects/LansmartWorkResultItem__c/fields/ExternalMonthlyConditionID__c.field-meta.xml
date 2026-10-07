@@ -4,5 +4,5 @@
     <label>月次条件外部ID</label>
     <type>Text</type>
     <required>false</required>
-    <length>100</length>
+    <length>255</length>
 </CustomField>

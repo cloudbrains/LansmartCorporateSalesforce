@@ -135,3 +135,10 @@ sf project deploy start \
 2026-09-01
 
 - LansmartInvoiceのPhoneNumberがoptionalになりました（Lansmart側で電話番号が空のまま保存できるため、必須だと請求書が同期できない）
+
+2026-10-07
+
+- 以下のText項目の長さが100から255に拡張されました（Lansmart側は191〜255文字まで保存できるため、100文字を超えると請求書が同期できない）
+  - LansmartExpenseItemのName
+  - LansmartWorkResultItemのName/ExternalPaymentItemID/ExternalMonthlyConditionID
+  - LansmartTransPortationItemのLineName
