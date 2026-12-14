@@ -3,7 +3,7 @@
     <fullName>PriceDiff__c</fullName>
     <label>金額差分</label>
     <type>Number</type>
-    <required>true</required>
+    <required>false</required>
     <scale>0</scale>
     <precision>18</precision>
 </CustomField>
