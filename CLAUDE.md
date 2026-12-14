@@ -73,19 +73,6 @@ LansmartとSalesforce間の双方向同期を実装：
 3. LansmartSyncError__cオブジェクトによるエラー追跡
 4. LansmartContractSyncRequest__cによる同期リクエスト管理
 
-## 連携セットアップ
-
-LansmartとSalesforce間のOAuth連携が必要で、LansmartシステムでAPIユーザーキーとアクセストークンを設定します。
-
-### 連携手順
-1. salesforceオプションを有効化（管理者）
-2. LansmartAPIアクセス用のユーザーキーとアクセストークンを発行（管理者）
-3. 企業オーナーでLansmartにログイン
-4. 企業設定-外部連携からsalesforce連携モーダルを開く
-5. salesforceとのOAuth連携を実行
-6. Lansmart連携画面でユーザーキーとアクセストークンを設定
-7. 契約同期/請求同期をそれぞれ実行
-
 ## テスト
 
 sfdx-lwc-jestを使用してLightning Web Componentのテストを実行します。変更前に必ずテストを実行して互換性を確認してください。
