@@ -142,3 +142,7 @@ sf project deploy start \
   - LansmartExpenseItemのName
   - LansmartWorkResultItemのName/ExternalPaymentItemID/ExternalMonthlyConditionID
   - LansmartTransPortationItemのLineName
+
+2026-12-14
+
+- LansmartWorkResultItemのPriceDiffがoptionalになりました（時間レンジオプションの無い費目では値が無く、必須だと請求書が同期できない）
