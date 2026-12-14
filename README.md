@@ -146,3 +146,10 @@ sf project deploy start \
 2026-12-14
 
 - LansmartWorkResultItemのPriceDiffがoptionalになりました（時間レンジオプションの無い費目では値が無く、必須だと請求書が同期できない）
+- LansmartOrderに事後明示（役務提供開始日・納品日より後に発注書を送付すること）の項目が追加されました。3項目ともoptionalです
+  - ActualOrderDate（実際の発注日）: 役務提供開始日（請負は納品日）以前の日付
+  - RetroactiveOrderReasonCategory（事後明示の理由）: `発注明示の漏れ・遅れ` / `社内承認の遅れ` / `緊急対応・突発業務の発生` / `取引先都合による遅延` / `その他`
+  - RetroactiveOrderReasonDetail（事後明示の理由の詳細）: 理由が`その他`のときだけ入力できます（1000文字まで）
+  - 事後明示に当たる発注書でだけ使われます。事後明示でない発注書では、入力しても反映されません
+  - ActualOrderDateとRetroactiveOrderReasonCategoryは両方入力するか、両方空にします。片方だけの場合や、ActualOrderDateが役務提供開始日・納品日より後の場合は同期エラーになります
+  - 3項目とも空のまま同期した場合は、従来どおり送付されます（実際の発注日・理由はLansmartの画面からあとで入力します）
