@@ -143,6 +143,10 @@ sf project deploy start \
   - LansmartWorkResultItemのName/ExternalPaymentItemID/ExternalMonthlyConditionID
   - LansmartTransPortationItemのLineName
 
+2026-12-03
+
+- LansmartOrderConfirmationのRejectCommentがLongTextArea（最大32,768文字）に変更されました（Lansmart側の差し戻しコメントに文字数制限がなく、255文字を超えると発注書が同期できない）
+
 2026-12-14
 
 - LansmartWorkResultItemのPriceDiffがoptionalになりました（時間レンジオプションの無い費目では値が無く、必須だと請求書が同期できない）
