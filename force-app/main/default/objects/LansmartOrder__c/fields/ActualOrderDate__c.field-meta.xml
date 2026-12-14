@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ActualOrderDate__c</fullName>
+    <label>実際の発注日</label>
+    <type>Date</type>
+    <required>false</required>
+</CustomField>
