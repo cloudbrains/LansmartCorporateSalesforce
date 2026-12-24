@@ -4,5 +4,5 @@
     <label>目的地</label>
     <type>Text</type>
     <required>true</required>
-    <length>100</length>
+    <length>255</length>
 </CustomField>
