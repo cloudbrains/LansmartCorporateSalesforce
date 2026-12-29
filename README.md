@@ -157,3 +157,10 @@ sf project deploy start \
   - 事後明示に当たる発注書でだけ使われます。事後明示でない発注書では、入力しても反映されません
   - ActualOrderDateとRetroactiveOrderReasonCategoryは両方入力するか、両方空にします。片方だけの場合や、ActualOrderDateが役務提供開始日・納品日より後の場合は同期エラーになります
   - 3項目とも空のまま同期した場合は、従来どおり送付されます（実際の発注日・理由はLansmartの画面からあとで入力します）
+
+2026-12-29
+
+- 以下のText項目の長さが100から255に拡張されました（Lansmart側の案件名は200文字まで入力でき、件名にも使われるため、100文字を超えると発注書や請求書が同期できない）
+  - LansmartOrderConfirmationのSubject
+  - LansmartInvoiceのTitle
+  - LansmartWorkReportのProjectName
