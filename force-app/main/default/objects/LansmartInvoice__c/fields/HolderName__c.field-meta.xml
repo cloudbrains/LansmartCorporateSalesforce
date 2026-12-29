@@ -3,6 +3,6 @@
     <fullName>HolderName__c</fullName>
     <label>口座名義</label>
     <type>Text</type>
-    <required>true</required>
+    <required>false</required>
     <length>100</length>
 </CustomField>
