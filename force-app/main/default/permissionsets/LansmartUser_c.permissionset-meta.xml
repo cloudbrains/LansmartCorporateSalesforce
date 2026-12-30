@@ -403,6 +403,11 @@
         <field>LansmartInvoice__c.PhoneNumber__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>LansmartInvoice__c.HolderName__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Lansamrtユーザー</label>
 </PermissionSet>

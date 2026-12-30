@@ -160,6 +160,7 @@ sf project deploy start \
 
 2026-12-29
 
+- LansmartInvoiceのHolderNameがoptionalになりました（Lansmart側で必須なのは口座名義カナだけで、口座名義は空のまま保存できるため、必須だと請求書が同期できない）
 - 以下のText項目の長さが100から255に拡張されました（Lansmart側の案件名は200文字まで入力でき、件名にも使われるため、100文字を超えると発注書や請求書が同期できない）
   - LansmartOrderConfirmationのSubject
   - LansmartInvoiceのTitle
